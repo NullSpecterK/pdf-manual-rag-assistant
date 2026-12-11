@@ -7,6 +7,7 @@
 [![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)](./app.py)
 [![Streamlit](https://img.shields.io/badge/STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![FAISS](https://img.shields.io/badge/FAISS-5A3DBA?style=for-the-badge)](#como-funciona)
+[![Demonstração](https://img.shields.io/badge/ABRIR-DEMONSTRA%C3%87%C3%83O-176B59?style=for-the-badge&logo=vercel&logoColor=white)](https://assistente-manuais-pdf.vercel.app/)
 [![Código](https://img.shields.io/badge/C%C3%93DIGO-NullSpecterK-202832?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NullSpecterK/pdf-manual-rag-assistant)
 
 **Protótipo que localiza trechos relevantes de um PDF para apoiar respostas em português.**
@@ -22,6 +23,8 @@
 **Etapa:** Protótipo funcional de estudo
 
 ## Visão geral
+
+**Demonstração publicada:** [assistente-manuais-pdf.vercel.app](https://assistente-manuais-pdf.vercel.app/)
 
 Aplicação em Streamlit que permite fazer perguntas em português sobre um manual em PDF. Em vez de depender apenas de uma resposta genérica do modelo, o fluxo recupera trechos do documento e os utiliza como contexto para gerar a resposta.
 
