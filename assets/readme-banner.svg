@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+  <title id="title">Assistente de Manuais em PDF</title><desc id="desc">Banner escuro violeta e âmbar para uma aplicação de busca e perguntas sobre PDFs.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11101B"/><stop offset="1" stop-color="#211A35"/></linearGradient><linearGradient id="accent"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#F4B860"/></linearGradient></defs>
+  <rect width="1200" height="240" rx="18" fill="url(#bg)"/><rect x="1" y="1" width="1198" height="238" rx="17" fill="none" stroke="#51436F"/>
+  <text x="60" y="72" fill="#B9A5FF" font-family="Consolas,monospace" font-size="16">DOCUMENT Q&amp;A · RETRIEVAL AUGMENTED GENERATION</text><text x="58" y="130" fill="#F7F5FF" font-family="Arial,sans-serif" font-weight="700" font-size="40">Assistente de Manuais em PDF</text><text x="60" y="165" fill="#C9C3D9" font-family="Arial,sans-serif" font-size="18">Perguntas contextualizadas por busca semântica em documentos</text>
+  <g transform="translate(975 50)" fill="none" stroke="url(#accent)" stroke-width="4"><path d="M15 2h89l38 38v111H15z"/><path d="M104 2v40h38M36 69h82M36 91h82M36 113h60" stroke-linecap="round"/><circle cx="133" cy="131" r="29" fill="#211A35"/><path d="M154 153l20 20" stroke-linecap="round"/></g>
+  <path d="M60 210h1080" stroke="url(#accent)" stroke-width="3"/>
+</svg>

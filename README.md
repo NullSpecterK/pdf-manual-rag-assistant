@@ -1,8 +1,25 @@
-# Assistente de Manuais em PDF — NVIDIA RAG
+<div align="center">
 
-**GitHub:** [NullSpecterK](https://github.com/NullSpecterK)
+<img src="assets/readme-banner.svg" alt="Assistente de Manuais em PDF — busca contextual em documentos" width="100%">
+
+# Assistente de Manuais em PDF
+
+[![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)](./app.py)
+[![Streamlit](https://img.shields.io/badge/STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![FAISS](https://img.shields.io/badge/FAISS-5A3DBA?style=for-the-badge)](#como-funciona)
+[![Código](https://img.shields.io/badge/C%C3%93DIGO-NullSpecterK-202832?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NullSpecterK/pdf-manual-rag-assistant)
+
+**Protótipo que localiza trechos relevantes de um PDF para apoiar respostas em português.**
+
+</div>
+
+## Navegação
+
+[Visão geral](#visão-geral) · [Fluxo RAG](#como-funciona) · [Recursos](#funcionalidades-implementadas) · [Executar](#como-executar) · [Limitações](#limitações-e-cuidados)
+
 **Categoria:** Python · Streamlit · RAG · IA generativa
-**Status:** Protótipo funcional de estudo
+
+**Etapa:** Protótipo funcional de estudo
 
 ## Visão geral
 
