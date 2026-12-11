@@ -1,8 +1,7 @@
 # Assistente de Manuais em PDF — NVIDIA RAG
 
-**Autor:** Kaiky Yoshio Ono Marins  
-**Portfólio:** [kaikysec.vercel.app](https://kaikysec.vercel.app/)  
-**Categoria:** Python · Streamlit · RAG · IA generativa  
+**GitHub:** [NullSpecterK](https://github.com/NullSpecterK)
+**Categoria:** Python · Streamlit · RAG · IA generativa
 **Status:** Protótipo funcional de estudo
 
 ## Visão geral
@@ -56,5 +55,3 @@ Nunca envie arquivos `.env` ou chaves reais ao Git.
 - Construção de um fluxo RAG sobre documentos.
 - Integração entre interface, embeddings, banco vetorial e modelo de linguagem.
 - Organização de uma aplicação de IA em etapas compreensíveis.
-
-© 2026 Kaiky Yoshio Ono Marins.
