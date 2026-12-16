@@ -59,9 +59,9 @@ Manuais extensos podem ser difíceis de consultar. O projeto experimenta uma int
 
 ## Como executar
 
-1. Instale as dependências listadas em `requirements.txt`.
+1. Na pasta do projeto, rode `python -m pip install -r requirements.txt`.
 2. Configure `NVIDIA_API_KEY` em um arquivo `.env` local ou nos Secrets do ambiente de hospedagem.
-3. Execute `streamlit run app.py`.
+3. Na mesma pasta, rode `python -m streamlit run app.py` e abra o endereço local mostrado no terminal.
 4. Utilize o manual PDF incluído no repositório.
 
 ## Limitações e cuidados
