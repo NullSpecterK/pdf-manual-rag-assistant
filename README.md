@@ -77,3 +77,5 @@ Nunca envie arquivos `.env` ou chaves reais ao Git.
 - Organização de uma aplicação de IA em etapas compreensíveis.
 
 Use apenas documentos com autorização para processamento externo. Os trechos recuperados são enviados ao provedor. A verificação confirma a presença literal do trecho, sem garantir a interpretação. Execute python -m unittest para os testes locais.
+
+Ambiente de referência Windows com Python 3.12. Instale com python -m pip install --require-hashes -r requirements.txt. A lista direta fica em requirements.in. Antes de publicar em outra plataforma, gere e confira o arquivo de versões nesse destino.
