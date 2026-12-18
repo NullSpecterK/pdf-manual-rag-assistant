@@ -62,7 +62,7 @@ Manuais extensos podem ser difíceis de consultar. O projeto experimenta uma int
 1. Na pasta do projeto, rode `python -m pip install -r requirements.txt`.
 2. Configure `NVIDIA_API_KEY` em um arquivo `.env` local ou nos Secrets do ambiente de hospedagem.
 3. Na mesma pasta, rode `python -m streamlit run app.py` e abra o endereço local mostrado no terminal.
-4. Utilize o manual PDF incluído no repositório.
+4. Forneça um manual autorizado como manual.pdf na raiz.
 
 ## Limitações e cuidados
 
@@ -75,3 +75,5 @@ Nunca envie arquivos `.env` ou chaves reais ao Git.
 - Construção de um fluxo RAG sobre documentos.
 - Integração entre interface, embeddings, banco vetorial e modelo de linguagem.
 - Organização de uma aplicação de IA em etapas compreensíveis.
+
+Use apenas documentos com autorização para processamento externo. Os trechos recuperados são enviados ao provedor. A verificação confirma a presença literal do trecho, sem garantir a interpretação. Execute python -m unittest para os testes locais.
