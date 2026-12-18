@@ -9,7 +9,7 @@ from langchain_community.document_loaders import PyPDFLoader
 from langchain_community.vectorstores import FAISS
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
-from langchain_core.runnables import RunnablePassthrough
+from evidence import answer, INSTRUCTION
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_nvidia_ai_endpoints import NVIDIAEmbeddings, ChatNVIDIA
 
@@ -66,14 +66,18 @@ def inicializar_rag():
     return vectorstore.as_retriever(search_kwargs={"k": 4})
 
 # Executa a inicialização do RAG
-retriever = inicializar_rag()
+try:
+    retriever = inicializar_rag()
 
-# 5. Configuração do Modelo de Linguagem (LLM) da NVIDIA (Llama 3.1 8B Instruct)
-llm = ChatNVIDIA(
-    model="meta/llama-3.1-8b-instruct",
-    nvidia_api_key=nvidia_api_key,
-    temperature=0.2
-)
+    # 5. Configuração do Modelo de Linguagem (LLM) da NVIDIA (Llama 3.1 8B Instruct)
+    llm = ChatNVIDIA(
+        model="meta/llama-3.1-8b-instruct",
+        nvidia_api_key=nvidia_api_key,
+        temperature=0.2
+    )
+except Exception:
+    st.error("Não foi possível iniciar a consulta ao manual. Confira a configuração e tente novamente.")
+    st.stop()
 
 # 6. Definição do Prompt Cross-Lingual (Lê em inglês, responde em português)
 template_prompt = """
@@ -89,12 +93,11 @@ Contexto (em inglês):
 Pergunta (em português): {question}
 Resposta em português:
 """
-prompt = ChatPromptTemplate.from_template(template_prompt)
+prompt = ChatPromptTemplate.from_template(template_prompt + INSTRUCTION)
 
 # Criação do Pipeline RAG (LangChain Expression Language - LCEL)
 rag_chain = (
-    {"context": retriever, "question": RunnablePassthrough()}
-    | prompt
+    prompt
     | llm
     | StrOutputParser()
 )
@@ -108,7 +111,7 @@ if "messages" not in st.session_state:
 # Exibe na tela as mensagens trocadas anteriormente
 for message in st.session_state.messages:
     with st.chat_message(message["role"]):
-        st.write(message["content"])
+        st.text(message["content"])
 
 # 8. Fluxo de Interação: Entrada do Usuário e Resposta da IA
 if prompt_usuario := st.chat_input("Ex: Qual é o significado do erro 4?"):
@@ -120,9 +123,6 @@ if prompt_usuario := st.chat_input("Ex: Qual é o significado do erro 4?"):
     # Gera e exibe a resposta do assistente baseada no PDF
     with st.chat_message("assistant"):
         with st.spinner("Consultando manual técnico..."):
-            try:
-                resposta = rag_chain.invoke(prompt_usuario)
-                st.write(resposta)
-                st.session_state.messages.append({"role": "assistant", "content": resposta})
-            except Exception as e:
-                st.error(f"Erro ao processar a requisição na API da NVIDIA: {e}")
+            resposta = answer(prompt_usuario, retriever, rag_chain)
+            st.text(resposta)
+            st.session_state.messages.append({"role": "assistant", "content": resposta})
